@@ -1,0 +1,2 @@
+This repository contains python codes that helps to visualize the very basic concepts of DSA like : linked lists, stacks, queues, trees.
+You can copy the respective code and execute it in a python interpreter.
